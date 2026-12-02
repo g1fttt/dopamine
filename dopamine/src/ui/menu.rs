@@ -1,18 +1,18 @@
-use std::fmt::Display;
-
-use crate::config::{Config, MultiSelectConfig};
-
 use crate::features::chams::{ChamsConfig, ChamsConfigKind, ChamsMaterialKind};
 use crate::features::esp::{EspConfig, EspConfigKind};
 use crate::features::glow::{GlowConfig, GlowConfigKind};
 use crate::features::misc::MiscConfig;
 use crate::features::visuals::VisualsConfig;
 
+use crate::config::{Config, MultiSelectConfig};
+
 use dopamine_sdk::interfaces::input_system;
 use enum_map::Enum;
 use imgui::{ColorEditFlags, SelectableFlags, StyleVarKind, WindowFlags};
 use strum::{VariantArray, VariantNames};
 use windows::Win32::UI::WindowsAndMessaging::ShowCursor;
+
+use std::fmt::Display;
 
 #[derive(Default)]
 struct ShouldDrawWindow {

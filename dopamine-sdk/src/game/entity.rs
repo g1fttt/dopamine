@@ -150,6 +150,7 @@ impl Entity {
   virtual_method!(pub fn abs_origin[9](&self) -> &Vec3);
   virtual_method!(pub fn is_alive[131](&self) -> bool);
   virtual_method!(pub fn is_player[132](&self) -> bool);
+  virtual_method!(pub fn update_client_side_animation[193](&self));
   virtual_method!(pub fn active_weapon[227](&self) -> Option<&Entity>);
   virtual_method!(fn max_clip_amount[305](&self) -> i32);
   virtual_method!(pub fn weapon_id[371](&self) -> WeaponId);

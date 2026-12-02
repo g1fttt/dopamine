@@ -25,5 +25,6 @@ impl EntityList {
 #[derive(Clone, Copy)]
 #[repr(C)]
 pub enum FrameStage {
+  NetUpdateEnd = 4,
   RenderEnd = 6,
 }
