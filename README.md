@@ -12,8 +12,9 @@ A fast, lightweight and (almost) feature-complete internal gamehack for Counter-
   <summary>Screenshots <i>(click to expand)</i></summary>
 
   ![Menu](/assets/menu.png)
-  ![Allies](/assets/allies.jpg)
-  ![Enemies](/assets/enemies.jpg)
+  ![Chams layers & glow](/assets/chams-layers-glow.jpg)
+  ![Chams & viewmodel origin](/assets/chams-viewmodel-origin.jpg)
+  ![Chams & ESP](/assets/chams-esp.png)
 </details>
 
 ## Features
