@@ -6,8 +6,8 @@ use windows::Win32::System::Memory::*;
 use windows::core::{Error as WindowsError, Result as WindowsResult};
 
 use std::ffi::c_void;
+use std::mem;
 use std::ops::FnPtr;
-use std::{mem, ptr};
 
 #[derive(Debug)]
 pub enum HookError {
@@ -83,7 +83,7 @@ impl<F: FnPtr> VmtHook<F> {
 
       *self.ptr_to_target = mem::transmute_copy(&callback);
 
-      VirtualProtect(self.ptr_to_target as *mut c_void, size_of::<usize>(), old, ptr::null_mut())
+      VirtualProtect(self.ptr_to_target as *mut c_void, size_of::<usize>(), old, &mut old)
     }
   }
 }
