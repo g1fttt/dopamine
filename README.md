@@ -28,6 +28,26 @@ A fast, lightweight and (almost) feature-complete internal gamehack for Counter-
     <li>Fov changer</li>
     <li>Viewmodel origin changer</li>
   </ul>
+  <li><b>ESP (players)</b></li>
+  <ul>
+    <li>Bounding box:</li>
+    <ul>
+      <li>Color modulation</li>
+    </ul>
+    <li>Health bar & amount</li>
+    <li>Weapon name & ammo amount</li>
+    <li>Name</li>
+    <li>Status:</li>
+    <ul>
+      <li>Color modulation</li>
+      <li>Scoped</li>
+      <li>Has C4</li>
+      <li>Has armor</li>
+      <li>Has defuser</li>
+      <li>Defusing</li>
+      <li>Planting</li>
+    </ul>
+  </ul>
   <li><b>Chams</b></li>
   <ul>
     <li>Modes:</li>
